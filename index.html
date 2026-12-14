@@ -1,0 +1,425 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff0f5">
+  <meta name="description" content="A little universe made exclusively for Alinawwwww. Made with love by Hassan.">
+  <title>ALINAWWWWW — a little universe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Caveat:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="ambient" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+
+  <div id="lock-screen" class="lock-screen">
+    <div class="lock-card">
+      <div class="lock-flower" aria-hidden="true"><svg class="rose-illustration lock-rose" viewBox="0 0 120 150" role="img" aria-label="A red rose" xmlns="http://www.w3.org/2000/svg">
+      <defs><linearGradient id="petallock" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffb4c7"/><stop offset=".48" stop-color="#d94368"/><stop offset="1" stop-color="#8f173b"/></linearGradient><linearGradient id="leaflock" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9fc58a"/><stop offset="1" stop-color="#315e43"/></linearGradient></defs>
+      <path d="M59 72 C59 99 58 119 61 145" fill="none" stroke="#47764e" stroke-width="5" stroke-linecap="round"/>
+      <path d="M59 111 C37 91 19 99 22 117 C36 127 49 122 59 111Z" fill="url(#leaflock)"/><path d="M60 128 C78 104 99 108 100 126 C88 140 72 138 60 128Z" fill="url(#leaflock)"/>
+      <path d="M57 112 L27 105 M62 130 L94 118" stroke="#d0dfb4" stroke-width="1.5" opacity=".8"/>
+      <g stroke="#a72d4e" stroke-width="1.2">
+        <ellipse cx="60" cy="43" rx="26" ry="35" fill="url(#petallock)"/>
+        <ellipse cx="42" cy="48" rx="20" ry="27" transform="rotate(-35 42 48)" fill="#e75d7e"/>
+        <ellipse cx="78" cy="48" rx="20" ry="27" transform="rotate(35 78 48)" fill="#c52f59"/>
+        <ellipse cx="48" cy="30" rx="17" ry="23" transform="rotate(-28 48 30)" fill="#f17b98"/>
+        <ellipse cx="72" cy="30" rx="17" ry="23" transform="rotate(28 72 30)" fill="#db456b"/>
+        <path d="M60 17 C78 16 86 31 78 44 C73 55 61 59 51 51 C39 42 44 25 60 17Z" fill="#b92550"/>
+        <path d="M60 25 C71 25 75 35 68 43 C63 49 54 45 54 38 C54 32 57 28 60 25Z" fill="#ff9db4"/>
+        <path d="M60 31 C66 31 67 38 61 40 C57 40 56 35 60 31Z" fill="#8f173b" stroke="none"/>
+      </g>
+    </svg></div>
+      <p class="eyebrow">A PRIVATE LITTLE CORNER</p>
+      <h1>ALINA<span>WWWWW</span></h1>
+      <p class="lock-intro">A little universe made exclusively for you.</p>
+      <div class="lock-art" aria-hidden="true">
+        <div class="lock-heart">♥</div>
+        <div class="lock-shackle"></div>
+        <div class="lock-body"><span></span></div>
+      </div>
+      <label class="sr-only" for="passcode">Four digit passcode</label>
+      <input id="passcode" class="passcode" inputmode="numeric" maxlength="4" autocomplete="off" placeholder="· · · ·" aria-label="Four digit passcode">
+      <p id="lock-error" class="lock-error" role="alert"></p>
+      <button id="unlock-btn" class="button button-primary">Open your little universe <span>♡</span></button>
+      <p class="lock-foot">A tiny clue: Hassan's lucky number.</p>
+      <div class="five-hearts" aria-label="Five pink hearts">♥ ♥ ♥ ♥ ♥</div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="#home" data-go="home">ALINA<span>WWWWW</span><i>♡</i></a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation">☰</button>
+    <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+      <button data-go="home" class="nav-link active">Home</button>
+      <button data-go="birthday" class="nav-link">Her story</button>
+      <button data-go="letter" class="nav-link">A letter</button>
+      <button data-go="little-world" class="nav-link">Our world</button>
+      <button data-go="music" class="nav-link">Our songs</button>
+    </nav>
+  </header>
+
+  <main id="site-content" class="site-content" aria-hidden="true">
+    <section id="home" class="page-section hero-section active">
+      <div class="hero-copy">
+        <p class="eyebrow">A LITTLE UNIVERSE, JUST FOR YOU</p>
+        <h2>For my <em>Apricity.</em></h2>
+        <p class="hero-name">ALINAWWWWW</p>
+        <p class="lead">Somewhere between all the stars, all the roses and all the little things… there is you.</p>
+        <p class="handwritten">Made with love, by Hassan.</p>
+        <button class="button button-primary" data-go="birthday">Come inside <span>♡</span></button>
+      </div>
+      <div class="hero-visual" aria-label="Illustration of a pink moon, stars and roses">
+        <div class="moon"></div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <span class="star star-a">✦</span><span class="star star-b">✧</span><span class="star star-c">✦</span>
+        <div class="rose rose-one"><svg class="rose-illustration" viewBox="0 0 120 150" role="img" aria-label="A red rose" xmlns="http://www.w3.org/2000/svg">
+      <defs><linearGradient id="petalhero1" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffb4c7"/><stop offset=".48" stop-color="#d94368"/><stop offset="1" stop-color="#8f173b"/></linearGradient><linearGradient id="leafhero1" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9fc58a"/><stop offset="1" stop-color="#315e43"/></linearGradient></defs>
+      <path d="M59 72 C59 99 58 119 61 145" fill="none" stroke="#47764e" stroke-width="5" stroke-linecap="round"/>
+      <path d="M59 111 C37 91 19 99 22 117 C36 127 49 122 59 111Z" fill="url(#leafhero1)"/><path d="M60 128 C78 104 99 108 100 126 C88 140 72 138 60 128Z" fill="url(#leafhero1)"/>
+      <path d="M57 112 L27 105 M62 130 L94 118" stroke="#d0dfb4" stroke-width="1.5" opacity=".8"/>
+      <g stroke="#a72d4e" stroke-width="1.2">
+        <ellipse cx="60" cy="43" rx="26" ry="35" fill="url(#petalhero1)"/>
+        <ellipse cx="42" cy="48" rx="20" ry="27" transform="rotate(-35 42 48)" fill="#e75d7e"/>
+        <ellipse cx="78" cy="48" rx="20" ry="27" transform="rotate(35 78 48)" fill="#c52f59"/>
+        <ellipse cx="48" cy="30" rx="17" ry="23" transform="rotate(-28 48 30)" fill="#f17b98"/>
+        <ellipse cx="72" cy="30" rx="17" ry="23" transform="rotate(28 72 30)" fill="#db456b"/>
+        <path d="M60 17 C78 16 86 31 78 44 C73 55 61 59 51 51 C39 42 44 25 60 17Z" fill="#b92550"/>
+        <path d="M60 25 C71 25 75 35 68 43 C63 49 54 45 54 38 C54 32 57 28 60 25Z" fill="#ff9db4"/>
+        <path d="M60 31 C66 31 67 38 61 40 C57 40 56 35 60 31Z" fill="#8f173b" stroke="none"/>
+      </g>
+    </svg></div><div class="rose rose-two"><svg class="rose-illustration" viewBox="0 0 120 150" role="img" aria-label="A red rose" xmlns="http://www.w3.org/2000/svg">
+      <defs><linearGradient id="petalhero2" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffb4c7"/><stop offset=".48" stop-color="#d94368"/><stop offset="1" stop-color="#8f173b"/></linearGradient><linearGradient id="leafhero2" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9fc58a"/><stop offset="1" stop-color="#315e43"/></linearGradient></defs>
+      <path d="M59 72 C59 99 58 119 61 145" fill="none" stroke="#47764e" stroke-width="5" stroke-linecap="round"/>
+      <path d="M59 111 C37 91 19 99 22 117 C36 127 49 122 59 111Z" fill="url(#leafhero2)"/><path d="M60 128 C78 104 99 108 100 126 C88 140 72 138 60 128Z" fill="url(#leafhero2)"/>
+      <path d="M57 112 L27 105 M62 130 L94 118" stroke="#d0dfb4" stroke-width="1.5" opacity=".8"/>
+      <g stroke="#a72d4e" stroke-width="1.2">
+        <ellipse cx="60" cy="43" rx="26" ry="35" fill="url(#petalhero2)"/>
+        <ellipse cx="42" cy="48" rx="20" ry="27" transform="rotate(-35 42 48)" fill="#e75d7e"/>
+        <ellipse cx="78" cy="48" rx="20" ry="27" transform="rotate(35 78 48)" fill="#c52f59"/>
+        <ellipse cx="48" cy="30" rx="17" ry="23" transform="rotate(-28 48 30)" fill="#f17b98"/>
+        <ellipse cx="72" cy="30" rx="17" ry="23" transform="rotate(28 72 30)" fill="#db456b"/>
+        <path d="M60 17 C78 16 86 31 78 44 C73 55 61 59 51 51 C39 42 44 25 60 17Z" fill="#b92550"/>
+        <path d="M60 25 C71 25 75 35 68 43 C63 49 54 45 54 38 C54 32 57 28 60 25Z" fill="#ff9db4"/>
+        <path d="M60 31 C66 31 67 38 61 40 C57 40 56 35 60 31Z" fill="#8f173b" stroke="none"/>
+      </g>
+    </svg></div>
+        <div class="hero-caption">you make ordinary days feel golden</div>
+      </div>
+      <div class="scroll-note">A little further into our universe <span>↓</span></div>
+    </section>
+
+    <section id="birthday" class="page-section story-section">
+      <div class="section-heading">
+        <p class="eyebrow">CHAPTER ONE · THE BEGINNING</p>
+        <h2>The day a beautiful soul arrived.</h2>
+        <p>Some dates become special simply because the world became a little brighter.</p>
+      </div>
+      <div class="birthday-card">
+        <div class="date-stamp"><span>8</span><small>JULY<br>2007</small></div>
+        <div class="clock-wrap"><div class="clock-face"><span class="clock-hand hour"></span><span class="clock-hand minute"></span><span class="clock-dot"></span></div><small>11:30 PM</small></div>
+        <div class="story-text">
+          <p>On <strong>8 July 2007</strong>, exactly at <strong>11:30 PM</strong>, a beautiful soul opened her eyes in this world.</p>
+          <p>A world where her cute little husband was already existing.</p>
+          <p>Sadly, he couldn't come to the hospital to meet her that day.</p>
+          <p>But he had one little promise to make.</p>
+          <p>One day, when a little girl with the same beautiful eyes as hers, carrying a little bit of her mother's childish behaviour, would be born, her father would surely come to meet her and hold her in his hands.</p>
+          <p>Until then, he had to wait for his little sunshine to grow up.</p>
+        </div>
+        <div class="story-signature">And so, the story began…</div>
+      </div>
+      <div class="chapter-soundtrack">
+        <div><p class="eyebrow">CHAPTER ONE SOUNDTRACK</p><h3>A song for the day my favourite soul arrived.</h3><p>Kinna Sona · Sunil Kamath</p></div>
+        <iframe title="Kinna Sona by Sunil Kamath on Spotify" src="https://open.spotify.com/embed/track/2gXZp1zDDA5bnPsLwrSMRj?utm_source=generator&theme=0" width="100%" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+      </div>
+      <button class="button button-soft" data-go="letter">Turn the page <span>→</span></button>
+    </section>
+
+    <section id="letter" class="page-section letter-section">
+      <div class="section-heading">
+        <p class="eyebrow">CHAPTER TWO · A LITTLE SOMETHING</p>
+        <h2>For my Linawwwwww.</h2>
+        <p>A small letter, with a very big amount of love.</p>
+      </div>
+      <div class="envelope-area">
+        <div class="envelope" id="envelope">
+          <div class="envelope-back"></div><div class="envelope-flap"></div>
+          <div class="envelope-front"></div><div class="envelope-seal">♥</div>
+          <div class="letter-paper">
+            <p class="letter-to">My Linawwwwww,</p>
+            <p>I hope this little message lands well. Fingers crossed, so my love. 😅 😅 😅 😅 😅</p>
+            <p>I want to say sorry for last night.</p>
+            <p>I know you're so forgiving and such a beautiful soul, but Linaw, I try to become better day by day.</p>
+            <p>I promise you something: my apology will be one time, but my efforts to change and not repeat the same mistakes will be forever. ♾️ ♾️ ♾️ ♾️ ♾️</p>
+            <p>You're my Apricity, my Liebestod.</p>
+            <p>You're my favourite little human in this entire universe.</p>
+            <p>I don't expect you to forget everything instantly. I just want to keep becoming someone who understands you better, treats your feelings more carefully and makes you feel loved.</p>
+            <p>I love you, my girl.</p>
+            <p class="letter-sign">Forever your Hassan. <span>🌹 🌹 🌹 🌹 🌹</span></p>
+          </div>
+        </div>
+        <button id="open-letter" class="button button-primary">I wanna say something <span>♡</span></button>
+        <p class="tiny-note" id="letter-hint">Tap the envelope when you're ready.</p>
+      </div>
+      <div class="chapter-soundtrack">
+        <div><p class="eyebrow">CHAPTER TWO SOUNDTRACK</p><h3>For the words I want you to feel.</h3><p>Oh Sahib · Zain Zohaib</p></div>
+        <iframe title="Oh Sahib on Spotify" src="https://open.spotify.com/embed/album/29hYmprNyxMkCWXFDg15b7?utm_source=generator&theme=0" width="100%" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+      </div>
+    </section>
+
+    <section id="little-world" class="page-section world-section">
+      <div class="section-heading">
+        <p class="eyebrow">CHAPTER THREE · OUR LITTLE LANGUAGE</p>
+        <h2>Some things only make sense in our world.</h2>
+        <p>Little words. Big meanings. A universe of our own.</p>
+      </div>
+      <div class="meaning-grid">
+        <article class="meaning-card" tabindex="0"><span class="card-icon">☀</span><h3>Apricity</h3><p>My sunshine on the coldest days. The warmth that finds you even when the world feels chilly.</p></article>
+        <article class="meaning-card" tabindex="0"><span class="card-icon">∞</span><h3>Liebestod</h3><p>A word for a love that refuses to be ordinary, a feeling imagined to reach beyond even death.</p></article>
+        <article class="meaning-card" tabindex="0"><span class="card-icon">08·07</span><h3>0807</h3><p>The birthday of a beautiful soul, and the little key to this universe.</p></article>
+        <article class="meaning-card" tabindex="0"><span class="card-icon">21:30</span><h3>Twenty-one thirty</h3><p>Our symbolic little time for those three words: I love you.</p></article>
+        <article class="meaning-card" tabindex="0"><span class="card-icon">A♡</span><h3>ALINAWWWWW</h3><p>Five letters, an unreasonable number of W's, and an entire universe of love.</p></article>
+        <article class="meaning-card" tabindex="0"><span class="card-icon">✧</span><h3>Our little world</h3><p>Where ordinary conversations become memories and little jokes become traditions.</p></article>
+      </div>
+      <div class="names-panel">
+        <div><p class="eyebrow">THE MANY NAMES OF MY GIRL</p><h3>How many names can one little kitty have?</h3></div>
+        <div class="nickname-list">
+          <button data-note="Five letters, an unreasonable number of W's, and an entire universe of love.">Linawwwwww</button>
+          <button data-note="My favourite person, my favourite notification and my favourite reason to smile.">Meri Jaan</button>
+          <button data-note="My little baby, my favourite source of happiness.">Mera Bachaw</button>
+          <button data-note="An adorable little creature with suspiciously powerful biceps.">Kittyyyyy</button>
+          <button data-note="The name that makes everything feel a little more beautiful.">ALINAWWWWW</button>
+          <button data-note="My sunshine on the coldest days.">My Apricity</button>
+          <button data-note="A little word for a love that refuses to be ordinary.">My Liebestod</button>
+        </div>
+        <p id="nickname-note" class="nickname-note" aria-live="polite">Choose a name. It has a little message waiting.</p>
+      </div>
+      <div class="chapter-soundtrack">
+        <div><p class="eyebrow">CHAPTER THREE SOUNDTRACK</p><h3>Some feelings are too big for ordinary words.</h3><p>Alfaaz · Hamza Malik &amp; Zain Zohaib</p></div>
+        <a class="chapter-spotify-link" href="https://open.spotify.com/search/Alfaaz%20Hamza%20Malik%20Zain%20Zohaib" target="_blank" rel="noopener">Listen to Alfaaz on Spotify ↗</a>
+      </div>
+      <div class="chapter-links">
+        <button class="button button-soft" data-go="kitty">Meet the bodyguard →</button>
+        <button class="button button-soft" data-go="teddy">Teddy corner →</button>
+        <button class="button button-soft" data-go="roses">Rose garden →</button>
+      </div>
+    </section>
+
+    <section id="kitty" class="page-section kitty-section">
+      <div class="section-heading">
+        <p class="eyebrow">VERY IMPORTANT SECURITY DEPARTMENT</p>
+        <h2>My personal bodyguard.</h2>
+        <p>Some people hire security. Hassan has a kitty with biceps.</p>
+      </div>
+      <div class="kitty-card">
+        <div class="kitty-drawing" id="kitty-drawing">
+          <svg viewBox="0 0 360 300" role="img" aria-label="Cute pink kitty with muscular arms and a bow">
+            <ellipse cx="180" cy="265" rx="110" ry="13" fill="#e7b5c6" opacity=".45"/>
+            <path d="M103 92 L92 25 Q91 15 103 23 L151 66 Q180 50 209 66 L257 23 Q269 15 268 25 L257 92" fill="#fff7f7" stroke="#b8758e" stroke-width="5" stroke-linejoin="round"/>
+            <path d="M111 91 Q180 37 249 91 L258 188 Q250 246 180 248 Q110 246 102 188Z" fill="#fff8f6" stroke="#b8758e" stroke-width="5"/>
+            <path d="M136 137 Q146 124 156 137" fill="none" stroke="#674a57" stroke-width="5" stroke-linecap="round"/>
+            <path d="M204 137 Q214 124 224 137" fill="none" stroke="#674a57" stroke-width="5" stroke-linecap="round"/>
+            <path d="M171 157 Q180 166 189 157 Q180 177 171 157" fill="#df8aa8"/>
+            <path d="M180 175 Q164 190 151 177 M180 175 Q196 190 209 177" fill="none" stroke="#674a57" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="180" cy="62" r="17" fill="#f5a9c2"/><path d="M180 62 Q146 27 137 50 Q132 72 180 69 Q228 72 223 50 Q214 27 180 62" fill="#ee8eaf" stroke="#b8758e" stroke-width="3"/>
+            <path d="M105 166 Q68 144 50 168 Q34 190 60 205 Q80 215 112 191" fill="#fff8f6" stroke="#b8758e" stroke-width="5"/>
+            <path d="M255 166 Q292 144 310 168 Q326 190 300 205 Q280 215 248 191" fill="#fff8f6" stroke="#b8758e" stroke-width="5"/>
+            <ellipse cx="52" cy="180" rx="25" ry="30" fill="#f4b0c6" stroke="#b8758e" stroke-width="4"/>
+            <ellipse cx="308" cy="180" rx="25" ry="30" fill="#f4b0c6" stroke="#b8758e" stroke-width="4"/>
+            <path d="M38 180 Q52 164 66 180 Q52 196 38 180 M294 180 Q308 164 322 180 Q308 196 294 180" fill="#fff1f5"/>
+            <path d="M125 242 Q180 215 235 242" fill="none" stroke="#b8758e" stroke-width="5" stroke-linecap="round"/>
+            <text x="180" y="285" text-anchor="middle" fill="#b8758e" font-family="DM Sans" font-size="12" font-weight="700">HASSAN'S SECURITY TEAM</text>
+          </svg>
+        </div>
+        <div class="kitty-copy"><p class="eyebrow">OFFICIAL SECURITY NOTICE</p><h3>People have bodyguards.<br>I have a kitty with biceps.</h3><p>She might be tiny and adorable, but apparently her biceps are responsible for my entire security system.</p><p>Nobody messes with her husband.</p>
+          <div class="kitty-actions"><button id="flex-btn" class="button button-primary">Test your biceps</button><button id="hug-btn" class="button button-soft">Give my bodyguard a hug</button></div>
+          <p id="kitty-message" class="kitty-message" aria-live="polite">Security status: waiting for inspection.</p>
+        </div>
+      </div>
+      <div class="chapter-links"><button class="button button-soft" data-go="teddy">Next: teddy corner →</button></div>
+    </section>
+
+    <section id="teddy" class="page-section teddy-section">
+      <div class="section-heading"><p class="eyebrow">A SOFT LITTLE CORNER</p><h2>For my teddy-loving girl.</h2><p>A teddy bear hug, delivered from a very long distance.</p></div>
+      <div class="teddy-stage">
+        <div class="teddy" id="teddy-bear" role="button" tabindex="0" aria-label="Give the teddy bear a hug">
+          <div class="ear ear-left"></div><div class="ear ear-right"></div><div class="teddy-head"><span class="eye eye-left"></span><span class="eye eye-right"></span><span class="muzzle"></span><span class="nose"></span></div><div class="teddy-body"></div><div class="arm arm-left"></div><div class="arm arm-right"></div><div class="leg leg-left"></div><div class="leg leg-right"></div><div class="teddy-bow">♡</div>
+        </div>
+        <div><p class="handwritten">A little bear for my favourite girl.</p><button id="teddy-hug" class="button button-primary">Give me a teddy hug</button><p id="teddy-message" class="tiny-note">Tap the bear. He's very friendly.</p></div>
+      </div>
+      <div class="chapter-links"><button class="button button-soft" data-go="roses">Next: rose garden →</button></div>
+    </section>
+
+    <section id="roses" class="page-section roses-section">
+      <div class="section-heading"><p class="eyebrow">A GARDEN FOR YOU</p><h2>Five little roses.</h2><p>Because some girls deserve flowers for no particular reason at all.</p></div>
+      <div class="rose-garden">
+        <div class="garden-rose"><div class="rose-bloom"><svg class="rose-illustration" viewBox="0 0 120 150" role="img" aria-label="A red rose" xmlns="http://www.w3.org/2000/svg">
+      <defs><linearGradient id="petalgarden1" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffb4c7"/><stop offset=".48" stop-color="#d94368"/><stop offset="1" stop-color="#8f173b"/></linearGradient><linearGradient id="leafgarden1" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9fc58a"/><stop offset="1" stop-color="#315e43"/></linearGradient></defs>
+      <path d="M59 72 C59 99 58 119 61 145" fill="none" stroke="#47764e" stroke-width="5" stroke-linecap="round"/>
+      <path d="M59 111 C37 91 19 99 22 117 C36 127 49 122 59 111Z" fill="url(#leafgarden1)"/><path d="M60 128 C78 104 99 108 100 126 C88 140 72 138 60 128Z" fill="url(#leafgarden1)"/>
+      <path d="M57 112 L27 105 M62 130 L94 118" stroke="#d0dfb4" stroke-width="1.5" opacity=".8"/>
+      <g stroke="#a72d4e" stroke-width="1.2">
+        <ellipse cx="60" cy="43" rx="26" ry="35" fill="url(#petalgarden1)"/>
+        <ellipse cx="42" cy="48" rx="20" ry="27" transform="rotate(-35 42 48)" fill="#e75d7e"/>
+        <ellipse cx="78" cy="48" rx="20" ry="27" transform="rotate(35 78 48)" fill="#c52f59"/>
+        <ellipse cx="48" cy="30" rx="17" ry="23" transform="rotate(-28 48 30)" fill="#f17b98"/>
+        <ellipse cx="72" cy="30" rx="17" ry="23" transform="rotate(28 72 30)" fill="#db456b"/>
+        <path d="M60 17 C78 16 86 31 78 44 C73 55 61 59 51 51 C39 42 44 25 60 17Z" fill="#b92550"/>
+        <path d="M60 25 C71 25 75 35 68 43 C63 49 54 45 54 38 C54 32 57 28 60 25Z" fill="#ff9db4"/>
+        <path d="M60 31 C66 31 67 38 61 40 C57 40 56 35 60 31Z" fill="#8f173b" stroke="none"/>
+      </g>
+    </svg></div><span>For your beautiful smile.</span></div>
+        <div class="garden-rose"><div class="rose-bloom"><svg class="rose-illustration" viewBox="0 0 120 150" role="img" aria-label="A red rose" xmlns="http://www.w3.org/2000/svg">
+      <defs><linearGradient id="petalgarden2" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffb4c7"/><stop offset=".48" stop-color="#d94368"/><stop offset="1" stop-color="#8f173b"/></linearGradient><linearGradient id="leafgarden2" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9fc58a"/><stop offset="1" stop-color="#315e43"/></linearGradient></defs>
+      <path d="M59 72 C59 99 58 119 61 145" fill="none" stroke="#47764e" stroke-width="5" stroke-linecap="round"/>
+      <path d="M59 111 C37 91 19 99 22 117 C36 127 49 122 59 111Z" fill="url(#leafgarden2)"/><path d="M60 128 C78 104 99 108 100 126 C88 140 72 138 60 128Z" fill="url(#leafgarden2)"/>
+      <path d="M57 112 L27 105 M62 130 L94 118" stroke="#d0dfb4" stroke-width="1.5" opacity=".8"/>
+      <g stroke="#a72d4e" stroke-width="1.2">
+        <ellipse cx="60" cy="43" rx="26" ry="35" fill="url(#petalgarden2)"/>
+        <ellipse cx="42" cy="48" rx="20" ry="27" transform="rotate(-35 42 48)" fill="#e75d7e"/>
+        <ellipse cx="78" cy="48" rx="20" ry="27" transform="rotate(35 78 48)" fill="#c52f59"/>
+        <ellipse cx="48" cy="30" rx="17" ry="23" transform="rotate(-28 48 30)" fill="#f17b98"/>
+        <ellipse cx="72" cy="30" rx="17" ry="23" transform="rotate(28 72 30)" fill="#db456b"/>
+        <path d="M60 17 C78 16 86 31 78 44 C73 55 61 59 51 51 C39 42 44 25 60 17Z" fill="#b92550"/>
+        <path d="M60 25 C71 25 75 35 68 43 C63 49 54 45 54 38 C54 32 57 28 60 25Z" fill="#ff9db4"/>
+        <path d="M60 31 C66 31 67 38 61 40 C57 40 56 35 60 31Z" fill="#8f173b" stroke="none"/>
+      </g>
+    </svg></div><span>For your childish little behaviour.</span></div>
+        <div class="garden-rose"><div class="rose-bloom"><svg class="rose-illustration" viewBox="0 0 120 150" role="img" aria-label="A red rose" xmlns="http://www.w3.org/2000/svg">
+      <defs><linearGradient id="petalgarden3" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffb4c7"/><stop offset=".48" stop-color="#d94368"/><stop offset="1" stop-color="#8f173b"/></linearGradient><linearGradient id="leafgarden3" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9fc58a"/><stop offset="1" stop-color="#315e43"/></linearGradient></defs>
+      <path d="M59 72 C59 99 58 119 61 145" fill="none" stroke="#47764e" stroke-width="5" stroke-linecap="round"/>
+      <path d="M59 111 C37 91 19 99 22 117 C36 127 49 122 59 111Z" fill="url(#leafgarden3)"/><path d="M60 128 C78 104 99 108 100 126 C88 140 72 138 60 128Z" fill="url(#leafgarden3)"/>
+      <path d="M57 112 L27 105 M62 130 L94 118" stroke="#d0dfb4" stroke-width="1.5" opacity=".8"/>
+      <g stroke="#a72d4e" stroke-width="1.2">
+        <ellipse cx="60" cy="43" rx="26" ry="35" fill="url(#petalgarden3)"/>
+        <ellipse cx="42" cy="48" rx="20" ry="27" transform="rotate(-35 42 48)" fill="#e75d7e"/>
+        <ellipse cx="78" cy="48" rx="20" ry="27" transform="rotate(35 78 48)" fill="#c52f59"/>
+        <ellipse cx="48" cy="30" rx="17" ry="23" transform="rotate(-28 48 30)" fill="#f17b98"/>
+        <ellipse cx="72" cy="30" rx="17" ry="23" transform="rotate(28 72 30)" fill="#db456b"/>
+        <path d="M60 17 C78 16 86 31 78 44 C73 55 61 59 51 51 C39 42 44 25 60 17Z" fill="#b92550"/>
+        <path d="M60 25 C71 25 75 35 68 43 C63 49 54 45 54 38 C54 32 57 28 60 25Z" fill="#ff9db4"/>
+        <path d="M60 31 C66 31 67 38 61 40 C57 40 56 35 60 31Z" fill="#8f173b" stroke="none"/>
+      </g>
+    </svg></div><span>For your beautiful heart.</span></div>
+        <div class="garden-rose"><div class="rose-bloom"><svg class="rose-illustration" viewBox="0 0 120 150" role="img" aria-label="A red rose" xmlns="http://www.w3.org/2000/svg">
+      <defs><linearGradient id="petalgarden4" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffb4c7"/><stop offset=".48" stop-color="#d94368"/><stop offset="1" stop-color="#8f173b"/></linearGradient><linearGradient id="leafgarden4" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9fc58a"/><stop offset="1" stop-color="#315e43"/></linearGradient></defs>
+      <path d="M59 72 C59 99 58 119 61 145" fill="none" stroke="#47764e" stroke-width="5" stroke-linecap="round"/>
+      <path d="M59 111 C37 91 19 99 22 117 C36 127 49 122 59 111Z" fill="url(#leafgarden4)"/><path d="M60 128 C78 104 99 108 100 126 C88 140 72 138 60 128Z" fill="url(#leafgarden4)"/>
+      <path d="M57 112 L27 105 M62 130 L94 118" stroke="#d0dfb4" stroke-width="1.5" opacity=".8"/>
+      <g stroke="#a72d4e" stroke-width="1.2">
+        <ellipse cx="60" cy="43" rx="26" ry="35" fill="url(#petalgarden4)"/>
+        <ellipse cx="42" cy="48" rx="20" ry="27" transform="rotate(-35 42 48)" fill="#e75d7e"/>
+        <ellipse cx="78" cy="48" rx="20" ry="27" transform="rotate(35 78 48)" fill="#c52f59"/>
+        <ellipse cx="48" cy="30" rx="17" ry="23" transform="rotate(-28 48 30)" fill="#f17b98"/>
+        <ellipse cx="72" cy="30" rx="17" ry="23" transform="rotate(28 72 30)" fill="#db456b"/>
+        <path d="M60 17 C78 16 86 31 78 44 C73 55 61 59 51 51 C39 42 44 25 60 17Z" fill="#b92550"/>
+        <path d="M60 25 C71 25 75 35 68 43 C63 49 54 45 54 38 C54 32 57 28 60 25Z" fill="#ff9db4"/>
+        <path d="M60 31 C66 31 67 38 61 40 C57 40 56 35 60 31Z" fill="#8f173b" stroke="none"/>
+      </g>
+    </svg></div><span>For the happiness you bring.</span></div>
+        <div class="garden-rose"><div class="rose-bloom"><svg class="rose-illustration" viewBox="0 0 120 150" role="img" aria-label="A red rose" xmlns="http://www.w3.org/2000/svg">
+      <defs><linearGradient id="petalgarden5" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffb4c7"/><stop offset=".48" stop-color="#d94368"/><stop offset="1" stop-color="#8f173b"/></linearGradient><linearGradient id="leafgarden5" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9fc58a"/><stop offset="1" stop-color="#315e43"/></linearGradient></defs>
+      <path d="M59 72 C59 99 58 119 61 145" fill="none" stroke="#47764e" stroke-width="5" stroke-linecap="round"/>
+      <path d="M59 111 C37 91 19 99 22 117 C36 127 49 122 59 111Z" fill="url(#leafgarden5)"/><path d="M60 128 C78 104 99 108 100 126 C88 140 72 138 60 128Z" fill="url(#leafgarden5)"/>
+      <path d="M57 112 L27 105 M62 130 L94 118" stroke="#d0dfb4" stroke-width="1.5" opacity=".8"/>
+      <g stroke="#a72d4e" stroke-width="1.2">
+        <ellipse cx="60" cy="43" rx="26" ry="35" fill="url(#petalgarden5)"/>
+        <ellipse cx="42" cy="48" rx="20" ry="27" transform="rotate(-35 42 48)" fill="#e75d7e"/>
+        <ellipse cx="78" cy="48" rx="20" ry="27" transform="rotate(35 78 48)" fill="#c52f59"/>
+        <ellipse cx="48" cy="30" rx="17" ry="23" transform="rotate(-28 48 30)" fill="#f17b98"/>
+        <ellipse cx="72" cy="30" rx="17" ry="23" transform="rotate(28 72 30)" fill="#db456b"/>
+        <path d="M60 17 C78 16 86 31 78 44 C73 55 61 59 51 51 C39 42 44 25 60 17Z" fill="#b92550"/>
+        <path d="M60 25 C71 25 75 35 68 43 C63 49 54 45 54 38 C54 32 57 28 60 25Z" fill="#ff9db4"/>
+        <path d="M60 31 C66 31 67 38 61 40 C57 40 56 35 60 31Z" fill="#8f173b" stroke="none"/>
+      </g>
+    </svg></div><span>Simply because you're you.</span></div>
+      </div>
+      <button id="collect-roses" class="button button-primary">Collect your roses</button>
+      <p id="rose-message" class="rose-message" aria-live="polite">A little garden is waiting for you.</p>
+      <div class="chapter-links"><button class="button button-soft" data-go="memories">Next: little memories →</button></div>
+    </section>
+
+    <section id="memories" class="page-section memories-section">
+      <div class="section-heading"><p class="eyebrow">LITTLE THINGS, BIG MEANINGS</p><h2>Things I never want to forget.</h2><p>Not every memory needs a photograph to be worth keeping.</p></div>
+      <div class="memory-grid">
+        <article><span>01</span><h3>Our long conversations</h3><p>How a quick hello can turn into hours of talking.</p></article>
+        <article><span>02</span><h3>Our private jokes</h3><p>The little things that make sense only in our world.</p></article>
+        <article><span>03</span><h3>Your kindness</h3><p>The prayers, the patience and the care you show.</p></article>
+        <article><span>04</span><h3>Your presence</h3><p>How an ordinary day can feel lighter because you're in it.</p></article>
+      </div>
+      <p class="tiny-note">This page is ready for Hassan to add real photos and memories later.</p>
+      <div class="chapter-links"><button class="button button-soft" data-go="music">Next: our songs →</button></div>
+    </section>
+
+    <section id="music" class="page-section music-section">
+      <div class="section-heading"><p class="eyebrow">THE SOUNDTRACK TO OUR LITTLE WORLD</p><h2>Songs that remind me of you.</h2><p>Five songs. Five little places in my heart.</p></div>
+      <div class="music-grid">
+        <article class="song-card">
+          <div class="song-number">01</div><div class="song-art art-rose"><svg class="rose-illustration song-rose" viewBox="0 0 120 150" role="img" aria-label="A red rose" xmlns="http://www.w3.org/2000/svg">
+      <defs><linearGradient id="petalsong" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffb4c7"/><stop offset=".48" stop-color="#d94368"/><stop offset="1" stop-color="#8f173b"/></linearGradient><linearGradient id="leafsong" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9fc58a"/><stop offset="1" stop-color="#315e43"/></linearGradient></defs>
+      <path d="M59 72 C59 99 58 119 61 145" fill="none" stroke="#47764e" stroke-width="5" stroke-linecap="round"/>
+      <path d="M59 111 C37 91 19 99 22 117 C36 127 49 122 59 111Z" fill="url(#leafsong)"/><path d="M60 128 C78 104 99 108 100 126 C88 140 72 138 60 128Z" fill="url(#leafsong)"/>
+      <path d="M57 112 L27 105 M62 130 L94 118" stroke="#d0dfb4" stroke-width="1.5" opacity=".8"/>
+      <g stroke="#a72d4e" stroke-width="1.2">
+        <ellipse cx="60" cy="43" rx="26" ry="35" fill="url(#petalsong)"/>
+        <ellipse cx="42" cy="48" rx="20" ry="27" transform="rotate(-35 42 48)" fill="#e75d7e"/>
+        <ellipse cx="78" cy="48" rx="20" ry="27" transform="rotate(35 78 48)" fill="#c52f59"/>
+        <ellipse cx="48" cy="30" rx="17" ry="23" transform="rotate(-28 48 30)" fill="#f17b98"/>
+        <ellipse cx="72" cy="30" rx="17" ry="23" transform="rotate(28 72 30)" fill="#db456b"/>
+        <path d="M60 17 C78 16 86 31 78 44 C73 55 61 59 51 51 C39 42 44 25 60 17Z" fill="#b92550"/>
+        <path d="M60 25 C71 25 75 35 68 43 C63 49 54 45 54 38 C54 32 57 28 60 25Z" fill="#ff9db4"/>
+        <path d="M60 31 C66 31 67 38 61 40 C57 40 56 35 60 31Z" fill="#8f173b" stroke="none"/>
+      </g>
+    </svg></div><div class="song-info"><h3>Kinna Sona</h3><p>Sunil Kamath · Bhaag Johnny</p><small>A melody for someone beautiful beyond words.</small></div>
+          <iframe title="Spotify player: Kinna Sona" class="spotify-embed" src="https://open.spotify.com/embed/track/2gXZp1zDDA5bnPsLwrSMRj?utm_source=generator&theme=0" width="100%" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </article>
+        <article class="song-card">
+          <div class="song-number">02</div><div class="song-art art-moon">☾</div><div class="song-info"><h3>Oh Sahib</h3><p>Zain Zohaib · Adnan Dhool</p><small>A song for a feeling that's hard to explain.</small></div>
+          <iframe title="Spotify player: Oh Sahib" class="spotify-embed" src="https://open.spotify.com/embed/album/29hYmprNyxMkCWXFDg15b7?utm_source=generator&theme=0" width="100%" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </article>
+        <article class="song-card">
+          <div class="song-number">03</div><div class="song-art art-letter">A</div><div class="song-info"><h3>Alfaaz</h3><p>Hamza Malik · Zain Zohaib</p><small>Some feelings are difficult to put into words.</small></div>
+          <a class="spotify-link" href="https://open.spotify.com/search/Alfaaz%20Hamza%20Malik%20Zain%20Zohaib" target="_blank" rel="noopener">Find on Spotify ↗</a>
+        </article>
+        <article class="song-card">
+          <div class="song-number">04</div><div class="song-art art-blush">♫</div><div class="song-info"><h3>Lovesong</h3><p>Adele · 21</p><small>For the romantic side of our little universe.</small></div>
+          <iframe title="Spotify player: Lovesong by Adele" class="spotify-embed" src="https://open.spotify.com/embed/track/2kJ7pLXwVfxJp50ruRngZ5?utm_source=generator&theme=0" width="100%" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </article>
+        <article class="song-card">
+          <div class="song-number">05</div><div class="song-art art-sky">♡</div><div class="song-info"><h3>Those Eyes</h3><p>New West</p><small>For the eyes I could never stop admiring.</small></div>
+          <iframe title="Spotify player: Those Eyes by New West" class="spotify-embed" src="https://open.spotify.com/embed/track/2psRActEWsTlYYd7EDoyVR?utm_source=generator&theme=0" width="100%" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </article>
+      </div>
+      <p class="spotify-note">Spotify playback depends on Spotify's availability, account and regional restrictions. Tap a player to listen; no music starts automatically.</p>
+      <div class="chapter-links"><button class="button button-primary" data-go="final">One last little thing →</button></div>
+    </section>
+
+    <section id="final" class="page-section final-section">
+      <div class="final-card">
+        <p class="eyebrow">ONE LAST LITTLE THING</p>
+        <h2>Dear ALINAWWWWW,</h2>
+        <div class="final-letter">
+          <p>I don't know how to fit an entire universe of feelings into a little website.</p>
+          <p>But I wanted to make something that belongs to you.</p>
+          <p>Something you can open whenever you want a little smile.</p>
+          <p>You're my Apricity.</p><p>My Liebestod.</p><p>My Linawwwwww.</p><p>My Meri Jaan.</p><p>My Mera Bachaw.</p><p>My favourite little kitty with suspiciously powerful biceps.</p>
+          <p>Thank you for existing.</p>
+          <p>And if there's one thing I hope you never forget, it's that somewhere in this enormous universe, there's a Hassan who feels incredibly lucky that you exist.</p>
+        </div>
+        <p class="handwritten final-sign">With love, your Hassan.</p>
+        <div class="five-hearts" aria-label="Five pink hearts">♥ ♥ ♥ ♥ ♥</div>
+        <button id="replay" class="button button-primary">Visit our little universe again ↻</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Made with love by Hassan.</p>
+    <p>For ALINAWWWWW, and only ALINAWWWWW.</p>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="./script.js"></script>
+</body>
+</html>
